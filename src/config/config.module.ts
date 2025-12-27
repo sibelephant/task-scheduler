@@ -33,6 +33,11 @@ import * as Joi from 'joi';
                 TWILIO_ACCOUNT_SID: Joi.string().required(),
                 TWILIO_AUTH_TOKEN: Joi.string().required(),
                 TWILIO_PHONE_NUMBER: Joi.string().required(),
+
+                // Firebase
+                FIREBASE_PROJECT_ID: Joi.string().allow('').default(''),
+                FIREBASE_PRIVATE_KEY: Joi.string().allow('').default(''),
+                FIREBASE_CLIENT_EMAIL: Joi.string().allow('').default(''),
             }),
         }),
     ],
